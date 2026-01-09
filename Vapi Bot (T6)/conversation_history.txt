@@ -1,0 +1,16 @@
+
+[2026-01-08T21:47:43.637604] English (spanish):
+  Original: hello I am rushil Patil
+  Translated: hola soy rushil patil
+
+[2026-01-08T21:48:02.419025] English (spanish):
+  Original: hello my name is rushil Patil and I study in 3rd year visit college
+  Translated: Hola mi nombre es Rushil Patil y estudio en tercer año de visita a la universidad.
+
+[2026-01-08T21:48:27.666822] Spanish (english):
+  Original: hola mi nombre es Rosell pádel by estudio en tercer año de visita hola
+  Translated: Hello, my name is Rosell Pádel by studying in my third year of visit. Hello.
+
+[2026-01-08T21:49:15.631567] English (spanish):
+  Original: hello my name is rushil Patil and study in 3rd year visit college
+  Translated: Hola mi nombre es Rushil Patil y estudio en tercer año visita la universidad.
